@@ -1,0 +1,16 @@
+{
+  "SARSA": {
+    "media": 9.768,
+    "std": 7.27372552981504,
+    "error_estandar": 0.2300153974913051,
+    "pasos_medios": 13.03,
+    "episodios": 1000
+  },
+  "Aleatorio": {
+    "media": -26.642,
+    "std": 16.110039396890667,
+    "error_estandar": 0.5094441768921982,
+    "pasos_medios": 16.47,
+    "episodios": 1000
+  }
+}

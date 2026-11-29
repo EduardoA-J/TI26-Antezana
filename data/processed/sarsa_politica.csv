@@ -1,0 +1,7 @@
+,accion
+Bajo / pendiente=0,Monitorear
+Bajo / pendiente=1,Evaluar
+Medio / pendiente=0,Monitorear
+Medio / pendiente=1,Evaluar
+Alto / pendiente=0,Alertar
+Alto / pendiente=1,Evaluar
