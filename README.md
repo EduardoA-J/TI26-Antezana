@@ -32,7 +32,7 @@ Los PDF son documentos estáticos: ejecutar notebooks actualiza CSV/JSON y figur
 ## Resultados ejecutados
 
 - KNN: F1=0.3342, recall=0.2606, ROC-AUC=0.6642; elección mediante 3 folds en entrenamiento.
-- Clustering: complete, 2 grupos, silhouette=0.3187, muestra de 2.000 pacientes de entrenamiento.
+- Clustering: compara Complete y Ward (8 configuraciones); seleccionado complete, 2 grupos, silhouette=0.3187, muestra de 2.000 pacientes de entrenamiento.
 - SARSA: retorno medio 8.23; aleatorio -25.20, 1.000 episodios de evaluación por política.
 
 Los tres enfoques son funcionales y resuelven problemas distintos. F1, silhouette y retorno no son métricas intercambiables: no se establece un ganador global. La separación de entrenamiento y prueba protege la evaluación supervisada; los dendrogramas muestran estructura descriptiva; SARSA aprende decisiones secuenciales dentro del entorno diseñado.
