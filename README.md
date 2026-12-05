@@ -39,6 +39,8 @@ Los tres enfoques son funcionales y resuelven problemas distintos. F1, silhouett
 
 ## Limitaciones
 
+KNN usa únicamente Manhattan. Se comparan K y escalado; esta versión no compara distancias, aunque la consigna solicita evaluar su influencia.
+
 Los datos históricos presentan sesgo de selección, ausencias y posibles diferencias demográficas. La imputación puede ocultar patrones clínicos y el escalado no elimina influencia de extremos. Clustering no descubre diagnósticos automáticamente. Las recompensas y transiciones SARSA son supuestas, no estimaciones causales del estudio. Antes de cualquier uso real se necesitarían validación externa y temporal, auditoría de equidad, calibración y revisión clínica. Para mejorar el ejercicio: sensibilidad a imputación, varias semillas SARSA y evaluación por hospital.
 
 Predicción retrospectiva con datos del día 3; no al ingreso. No se valida estrictamente supervivencia y permanencia hospitalaria en ese momento. La reserva del dataset y compartir acceso con el docente deben coordinarse con él; no se enviaron mensajes ni invitaciones.
