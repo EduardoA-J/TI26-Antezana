@@ -1,4 +1,4 @@
 enfoque,objetivo,metrica,valor,ventaja,limitacion
 KNN,Mortalidad hospitalaria,F1 en prueba,0.3342391304347826,"Simple, no paramétrico",Distancias sensibles a escala; falsos negativos
 Jerárquico,Perfiles descriptivos,Silhouette,0.3186758594997045,Dendrogramas interpretables,Costo cuadrático; atípicos e imputación
-SARSA,Seguimiento simulado,Retorno medio simulado,9.768,Aprende decisiones secuenciales,Recompensas y transiciones supuestas
+SARSA,Seguimiento simulado,Retorno medio simulado,8.231,Aprende decisiones secuenciales,Recompensas y transiciones supuestas

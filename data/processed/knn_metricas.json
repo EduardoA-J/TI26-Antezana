@@ -5,5 +5,7 @@
   "f1": 0.3342391304347826,
   "roc_auc": 0.6642451721928357,
   "f1_cv": 0.34767850075379236,
-  "parametros": "{'knn__metric': 'manhattan', 'knn__n_neighbors': 3, 'pre__num__scale': StandardScaler()}"
+  "parametros": "{'knn__metric': 'manhattan', 'knn__n_neighbors': 3, 'pre__num__scale': StandardScaler()}",
+  "baseline_accuracy": 0.7408017572762219,
+  "baseline_f1": 0.0
 }
